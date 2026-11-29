@@ -23,11 +23,10 @@ for the Software shall terminate as of the date such litigation is filed.
 
 Patent Applications
 
-Four provisional patent applications covering Cognograph's spatial AI
-innovations were filed with the United States Patent and Trademark Office
-in February 2026. The applications cover:
+Four provisional patent applications were filed with the United States
+Patent and Trademark Office in February 2026. By application number:
 
-1. Graph-based automatic context assembly in AI conversation interfaces
-2. Spatial topology-based agent permission and orchestration control
-3. Position-based trigger activation in spatial computing interfaces
-4. Conversational plan refinement with preview and atomic execution
+1. 63/979,198: spatial context injection via graph traversal
+2. 63/979,201: node-based AI orchestration
+3. 63/979,203: spatial triggers and templates
+4. 63/979,205: plan-preview-apply with atomic materialization
