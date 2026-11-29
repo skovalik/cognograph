@@ -207,12 +207,12 @@ If you're not sure where to start, open an issue.
 
 ## Patent Status
 
-Patent pending. Four provisional patent applications filed February 2026 covering:
+Patent pending. Four provisional patent applications filed February 2026:
 
-1. **Context Injection:** Graph-based automatic context assembly for AI conversations
-2. **Spatial Agent Orchestration:** Canvas topology controlling agent permissions and behavior
-3. **Spatial Triggers:** Canvas position as a trigger condition for automated workflows
-4. **Plan-Preview-Apply:** Conversational plan refinement with ghost-node preview and atomic execution
+1. **63/979,198:** spatial context injection via graph traversal
+2. **63/979,201:** node-based AI orchestration
+3. **63/979,203:** spatial triggers and templates
+4. **63/979,205:** plan-preview-apply with atomic materialization
 
 ---
 
